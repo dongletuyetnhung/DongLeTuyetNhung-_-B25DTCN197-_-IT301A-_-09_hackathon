@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
+- **Họ tên:**Đồng Lê Tuyet Nhung
+- **Lớp:**CNTT2
 - **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**gemini
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**https://share.gemini.google/7KAmDf0WxmGv
 
 ## 4.6. Khách tiêm rời hàng chờ
 
